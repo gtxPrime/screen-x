@@ -1,0 +1,464 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenX</string>
+
+    <!-- 通用 -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="close">关闭</string>
+    <string name="dismiss">忽略</string>
+    <string name="done">完成</string>
+    <string name="back">返回</string>
+    <string name="later">稍后</string>
+    <string name="confirm">确认</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="refresh">刷新</string>
+    <string name="settings">设置</string>
+    <string name="library">图库</string>
+    <string name="share">分享</string>
+    <string name="rename">重命名</string>
+    <string name="edit">编辑</string>
+    <string name="all">全部</string>
+    <string name="videos">视频</string>
+    <string name="screenshots">截图</string>
+    <string name="search">搜索</string>
+
+    <!-- 语言选择 -->
+    <string name="language">语言</string>
+    <string name="app_language">应用语言</string>
+    <string name="select_language">选择语言</string>
+    <string name="language_subtitle">选择你偏好的界面语言</string>
+    <string name="lang_en">English</string>
+    <string name="lang_es">Español</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_hi">हिन्दी</string>
+    <string name="lang_zh">中文简体</string>
+
+    <!-- 设置分组 -->
+    <string name="section_storage_safety">存储与安全</string>
+    <string name="section_video_capture">视频录制</string>
+    <string name="section_audio_voice">音频与语音优先</string>
+    <string name="section_recording_controls">录制控制</string>
+    <string name="section_appearance_theme">外观与主题</string>
+    <string name="section_stealth_recording">隐蔽录制</string>
+    <string name="section_about">关于 ScreenX</string>
+
+    <!-- 存储与安全设置 -->
+    <string name="setting_safe_storage_title">安全存储自动停止</string>
+    <string name="setting_safe_storage_sub">存储空间耗尽前自动停止录制</string>
+    <string name="setting_safe_stop_buffer_title">安全停止缓冲</string>
+    <string name="setting_safe_stop_buffer_sub">用于确保文件正常收尾的存储缓冲</string>
+    <string name="dialog_safe_stop_buffer_title">安全停止存储阈值</string>
+    <string name="setting_internal_storage_title">内部存储</string>
+    <string name="setting_internal_storage_sub_fmt">剩余 %1$s GB • %2$s</string>
+    <string name="safe_stop_active">安全停止已启用</string>
+    <string name="safe_stop_off">安全停止已关闭</string>
+    <string name="percent_used_fmt">已用 %1$d%%</string>
+    <string name="setting_save_location_title">保存位置</string>
+    <string name="setting_save_location_sub">系统共享目录 Movies/ScreenX</string>
+    <string name="save_location_movies">Movies</string>
+    <string name="toast_location_locked">位置已锁定在标准的 Movies/ScreenX</string>
+
+    <!-- 视频录制设置 -->
+    <string name="setting_resolution_title">分辨率</string>
+    <string name="setting_resolution_sub">屏幕录制视频分辨率</string>
+    <string name="dialog_select_resolution">选择分辨率</string>
+    <string name="setting_fps_title">帧率</string>
+    <string name="setting_fps_sub">每秒帧数运动速率</string>
+    <string name="dialog_select_fps">选择帧率</string>
+    <string name="setting_bitrate_title">视频码率</string>
+    <string name="setting_bitrate_sub">视频编码码率与画质</string>
+    <string name="dialog_select_bitrate">选择码率</string>
+    <string name="setting_orientation_title">屏幕方向</string>
+    <string name="setting_orientation_sub">锁定屏幕方向或跟随系统</string>
+    <string name="orientation_auto">自动</string>
+    <string name="orientation_portrait">竖屏</string>
+    <string name="orientation_landscape">横屏</string>
+
+    <!-- 音频设置 -->
+    <string name="setting_audio_input_title">音频输入</string>
+    <string name="dialog_select_audio">选择音频源</string>
+    <string name="audio_sub_mic">仅麦克风语音采集</string>
+    <string name="audio_sub_system">仅设备内部音频</string>
+    <string name="audio_sub_dual">麦克风与内部音频（人声优先）</string>
+    <string name="audio_sub_none">静音</string>
+    <string name="audio_sub_stealth_locked">隐蔽录制时锁定为静音</string>
+    <string name="toast_audio_locked_stealth">当隐蔽录制设为默认时，音频锁定为“静音”</string>
+    <string name="audio_opt_mic">仅麦克风</string>
+    <string name="audio_opt_system">仅内部音频</string>
+    <string name="audio_opt_dual">麦克风 + 内部音频（合并）</string>
+    <string name="audio_opt_none">无音频（静音）</string>
+    <string name="audio_display_mic">麦克风</string>
+    <string name="audio_display_system">内部音频</string>
+    <string name="audio_display_dual">麦克风 + 内部音频</string>
+    <string name="audio_display_none">无音频</string>
+    <string name="audio_display_muted">已静音</string>
+    <string name="setting_voice_priority_title">语音优先（自动闪避）</string>
+    <string name="setting_voice_priority_sub">说话时自动压低游戏音量，让解说更清晰</string>
+    <string name="setting_mic_boost_title">麦克风增益</string>
+    <string name="setting_mic_boost_sub">语音采集的数字前置放大增益</string>
+    <string name="dialog_mic_boost">麦克风增强</string>
+    <string name="setting_internal_audio_mix_title">内部音频混合</string>
+    <string name="setting_internal_audio_mix_sub_dual">游戏音频音量平衡（双音频建议使用耳机）</string>
+    <string name="setting_internal_audio_mix_sub_sys">系统音频电平平衡</string>
+    <string name="dialog_internal_audio_mix">内部音频混合电平</string>
+    <string name="setting_vocal_clarity_title">人声清晰滤波器</string>
+    <string name="setting_vocal_clarity_sub">120Hz 高通滤波，减少手机低频震动噪声</string>
+
+    <!-- 录制控制设置 -->
+    <string name="setting_countdown_title">开始倒计时</string>
+    <string name="setting_countdown_sub">开始录制前的延迟计时</string>
+    <string name="dialog_select_countdown">选择倒计时</string>
+    <string name="countdown_off">关闭</string>
+    <string name="setting_shake_stop_title">摇一摇停止</string>
+    <string name="setting_shake_stop_sub">用力摇晃手机结束录制</string>
+    <string name="setting_screen_off_stop_title">熄屏时停止</string>
+    <string name="setting_screen_off_stop_sub">屏幕关闭或锁定时结束任何类型的录制</string>
+    <string name="setting_keep_screen_awake_title">保持屏幕常亮</string>
+    <string name="setting_keep_screen_awake_sub">录制或倒计时期间防止屏幕关闭或休眠</string>
+    <string name="setting_status_bar_pill_title">状态栏实时动态</string>
+    <string name="setting_status_bar_pill_sub">在状态栏及支持的设备上的实时动态处显示倒计时与录制相关按钮</string>
+    <string name="notif_countdown_title_fmt">%1$d 秒后开始…</string>
+    <string name="notif_countdown_sub">屏幕录制即将开始</string>
+    <string name="notif_action_cancel">取消</string>
+    <string name="toast_notif_permission_fallback">通知被禁用。已强制启用浮动控件作为后备，以便你可以停止录制。</string>
+    <string name="toast_stealth_notif_fallback">通知被禁用。隐蔽录制已激活；请通过 ScreenX 界面或快捷设置停止。</string>
+    <string name="toast_notif_denied_warning">通知权限被拒绝。录制控件与胶囊都不会出现在状态栏。</string>
+    <string name="setting_status_bar_pill_perm_warning">通知被禁用。点击此处前往设置允许通知。</string>
+    <string name="setting_floating_controls_title">悬浮控制条</string>
+    <string name="setting_floating_controls_sub">可移动、悬浮在屏幕上的快捷控制条</string>
+    <string name="dialog_floating_ball">悬浮控制条显示方式</string>
+    <string name="floating_hide_always">不显示</string>
+    <string name="floating_while_recording">仅录制时显示</string>
+    <string name="floating_always">始终显示</string>
+    <string name="floating_status_hidden">已隐藏</string>
+    <string name="floating_status_always">始终激活</string>
+    <string name="floating_status_recording">录制中</string>
+    <string name="setting_hide_ball_rec_title">录制时隐藏悬浮控制条</string>
+    <string name="setting_hide_ball_rec_sub">录制进行中时自动隐藏悬浮控制条</string>
+    <string name="toast_overlay_permission_ball">需要权限才能显示悬浮控制条</string>
+    <string name="toast_allow_overlay">请允许“显示在其他应用上层”以显示悬浮控制条</string>
+    <string name="setting_qs_tile_title">快捷设置磁贴</string>
+    <string name="setting_qs_tile_sub">将 ScreenX 磁贴添加到快捷设置面板</string>
+    <string name="qs_tile_add_btn">添加磁贴</string>
+    <string name="toast_tile_added">ScreenX 磁贴已添加到快捷设置！</string>
+    <string name="toast_tile_manual_guide">下拉通知栏两次，点击编辑/铅笔图标，将 ScreenX 拖到活动磁贴中。</string>
+
+    <!-- 外观与主题设置 -->
+    <string name="setting_theme_mode_title">主题模式</string>
+    <string name="setting_theme_mode_sub">深色、浅色或跟随系统</string>
+    <string name="dialog_select_theme">选择应用主题</string>
+    <string name="theme_light">浅色模式</string>
+    <string name="theme_dark">深色模式</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_dynamic">动态壁纸取色</string>
+
+    <!-- 隐蔽录制设置 -->
+    <string name="setting_stealth_rec_title">隐蔽录制</string>
+    <string name="setting_stealth_rec_sub">需与禁止录屏的app交互时使用</string>
+    <string name="setting_wireless_adb_title">无线 ADB 配对</string>
+    <string name="setting_wireless_adb_sub_paired">设备已配对，可进行隐蔽录制</string>
+    <string name="setting_wireless_adb_sub_unpaired">通过无线调试配对设备</string>
+    <string name="badge_paired">已配对</string>
+    <string name="badge_set_up">去设置</string>
+    <string name="setting_default_engine_title">默认引擎</string>
+    <string name="setting_default_engine_sub">标准录制按钮使用的引擎</string>
+    <string name="dialog_default_recording_mode">默认录制模式</string>
+    <string name="mode_mediaprojection">MediaProjection（默认）</string>
+    <string name="mode_stealth">仅隐蔽录制</string>
+    <string name="mode_ask">每次询问</string>
+    <string name="mode_display_stealth">隐蔽</string>
+    <string name="mode_display_prompt">询问</string>
+    <string name="mode_display_standard">标准</string>
+    <string name="setting_swap_cards_title">交换首页主卡片</string>
+    <string name="setting_swap_cards_sub">将隐蔽录制设为主要大卡片，标准录制设为次要</string>
+    <string name="setting_stealth_rules_title">隐蔽录制详情与规则</string>
+    <string name="setting_stealth_rules_sub">点击查看隐蔽录制的限制</string>
+    <string name="badge_stealth">隐蔽</string>
+
+    <!-- 关于设置 -->
+    <string name="setting_about_app_title">ScreenX 录屏</string>
+    <string name="setting_about_app_sub_fmt">版本 %1$s • 专业屏幕录制</string>
+    <string name="setting_check_updates_title">检查更新</string>
+    <string name="setting_check_updates_sub_idle">检查 GitHub 发布页获取最新版本</string>
+    <string name="setting_check_updates_sub_checking">正在连接 GitHub…</string>
+    <string name="status_checking">检查中…</string>
+    <string name="toast_update_latest_fmt">已是最新版本！ScreenX v%1$s 为最新版本。</string>
+    <string name="toast_update_error_fmt">无法检查更新：%1$s</string>
+    <string name="setting_auto_check_updates_title">启动时检查更新</string>
+    <string name="setting_auto_check_updates_sub">启动时自动检查 GitHub 新版本</string>
+    <string name="setting_refresh_rate_title">显示刷新率</string>
+    <string name="setting_refresh_rate_sub_fmt">面板最高支持 %1$d Hz</string>
+
+    <!-- ADB 配对对话框 -->
+    <string name="adb_pairing_dialog_title">无线 ADB 配对</string>
+    <string name="adb_pairing_step_header">如何配对：</string>
+    <string name="adb_pairing_step1">1. 前往 设置 &gt; 系统 &gt; 开发者选项 &gt; 无线调试。</string>
+    <string name="adb_pairing_step2">2. 点击“使用配对码配对设备”。</string>
+    <string name="adb_pairing_step3">3. 在下方输入该界面显示的 6 位配对码和配对端口。</string>
+    <string name="adb_pairing_port_label">配对端口</string>
+    <string name="adb_pairing_code_label">6 位配对码</string>
+    <string name="adb_pairing_btn">配对设备</string>
+    <string name="adb_pairing_status_pairing">配对中…</string>
+    <string name="adb_pairing_success">配对成功！</string>
+    <string name="adb_pairing_failed_fmt">配对失败：%1$s</string>
+    <string name="adb_pairing_missing_fields">请输入配对端口和 6 位配对码。</string>
+    <string name="adb_pairing_already_paired">无线 ADB 已配对并就绪。</string>
+    <string name="adb_unpair_btn">取消配对</string>
+
+    <!-- ADB 限制对话框 -->
+    <string name="adb_rules_title">隐蔽录制规则与限制</string>
+    <string name="adb_rules_subtitle">不可检测录制的注意事项</string>
+    <string name="adb_rules_audio_title">不采集音频</string>
+    <string name="adb_rules_audio_desc">Android 内置的 screenrecord 二进制不采集音频。隐蔽录制仅为视频。</string>
+    <string name="adb_rules_orientation_title">固定设备方向</string>
+    <string name="adb_rules_orientation_desc">ADB 不支持录制过程中旋转。请以开始录制时的方向进行录制。</string>
+    <string name="adb_rules_reboot_title">重启后配对重置</string>
+    <string name="adb_rules_reboot_desc">设备重启后无线调试端口会变化。重启后需要重新配对。</string>
+    <string name="adb_rules_wifi_title">需要 Wi-Fi 连接</string>
+    <string name="adb_rules_wifi_desc">无线调试要求设备保持活动的 Wi-Fi 连接。</string>
+    <string name="adb_rules_understand">我明白了</string>
+    <string name="adb_rules_enable_btn">启用隐蔽录制</string>
+
+    <!-- 首页 -->
+    <string name="home_ready_to_record">准备录制</string>
+    <string name="home_recording_screen">正在录屏…</string>
+    <string name="home_ready_for_stealth">隐蔽录制就绪</string>
+    <string name="home_stealth_recording">隐蔽录制中…</string>
+    <string name="home_record_btn">录制</string>
+    <string name="home_recording_btn">录制中</string>
+    <string name="home_tap_to_start">点击开始录制</string>
+    <string name="home_tap_to_stop">点击停止录制</string>
+    <string name="home_rec_badge">REC</string>
+    <string name="home_stealth_title">隐蔽录制</string>
+    <string name="home_stealth_sub">避免禁止录屏应用发现的不可检测录制方式</string>
+    <string name="home_standard_title">标准录制</string>
+    <string name="home_standard_sub">MediaProjection 屏幕录制</string>
+    <string name="home_start_stealth">开始隐蔽录制</string>
+    <string name="home_stop_stealth">停止隐蔽录制</string>
+    <string name="home_pair_adb">配对 ADB</string>
+    <string name="home_unpaired">未配对</string>
+    <string name="home_take_screenshot">截屏</string>
+    <string name="home_trim_video">剪辑</string>
+    <string name="home_recent_recordings">最近录制</string>
+    <string name="home_view_all">查看全部</string>
+    <string name="home_no_recordings">暂无录制</string>
+    <string name="home_no_recordings_sub">你的屏幕录制和截屏将显示在此处</string>
+    <string name="home_storage_info_fmt">剩余 %1$s GB • 已用 %2$d%%</string>
+    <string name="home_toast_finalizing">正在收尾录制，请稍候…</string>
+    <string name="home_toast_refreshed_fmt">图库已刷新（%1$d 项）</string>
+    <string name="home_toast_stealth_not_paired">隐蔽录制尚未配对。请先完成设置。</string>
+    <string name="home_toast_stealth_error_fmt">无法开始隐蔽录制：%1$s</string>
+
+    <!-- 图库/媒体库界面 -->
+    <string name="library_title">图库</string>
+    <string name="library_all">全部</string>
+    <string name="library_videos">视频</string>
+    <string name="library_screenshots">截屏</string>
+    <string name="library_no_items">暂无录制</string>
+    <string name="library_no_items_sub">录制第一段屏幕视频后即可在此查看</string>
+    <string name="library_delete_dialog_title">删除录制</string>
+    <string name="library_delete_dialog_msg">确定要永久删除此项吗？</string>
+    <string name="library_rename_dialog_title">重命名文件</string>
+    <string name="library_rename_label">新文件名</string>
+    <string name="library_rename_success">重命名成功</string>
+    <string name="library_rename_failed">重命名文件失败</string>
+    <string name="library_deleted_success">录制已删除</string>
+
+    <!-- 视频剪辑界面 -->
+    <string name="trimmer_title">视频编辑</string>
+    <string name="trimmer_mode_trim">裁剪视频</string>
+    <string name="trimmer_mode_delete">删除片段</string>
+    <string name="trimmer_mode_split">分割视频</string>
+    <string name="trimmer_no_video">选择要编辑的视频</string>
+    <string name="trimmer_no_video_sub">从图库中选择一段录制视频进行裁剪、删除片段或分割。</string>
+    <string name="trimmer_open_file">打开视频文件</string>
+    <string name="trimmer_save_changes">保存</string>
+    <string name="trimmer_export">导出视频</string>
+    <string name="trimmer_play">播放</string>
+    <string name="trimmer_pause">暂停</string>
+    <string name="trimmer_reset">重置</string>
+    <string name="trimmer_start_time">开始：%1$s</string>
+    <string name="trimmer_end_time">结束：%1$s</string>
+    <string name="trimmer_duration">时长：%1$s</string>
+    <string name="trimmer_toast_min_duration">选区至少需要 0.5 秒</string>
+    <string name="trimmer_toast_trim_saved">裁剪后的视频已保存！</string>
+    <string name="trimmer_toast_trim_failed_fmt">裁剪失败：%1$s</string>
+    <string name="trimmer_toast_delete_min">删除片段至少需要 0.5 秒</string>
+    <string name="trimmer_toast_delete_saved">片段已删除并保存！</string>
+    <string name="trimmer_toast_delete_failed_fmt">删除失败：%1$s</string>
+    <string name="trimmer_toast_split_start_min">分割点距开头至少 0.5 秒</string>
+    <string name="trimmer_toast_split_end_min">分割点距结尾至少 0.5 秒</string>
+    <string name="trimmer_toast_split_saved">已分割为第 1 部分和第 2 部分 — 已保存！</string>
+    <string name="trimmer_toast_split_failed_fmt">分割失败：%1$s</string>
+    <string name="trimmer_toast_split_at_fmt">视频已在 %1$s 处分割</string>
+    <string name="trimmer_toast_split_boundary">无法在过于靠近片段边界处分割</string>
+    <string name="trimmer_toast_select_segment">请先选择一个片段</string>
+    <string name="trimmer_toast_all_deleted">所有片段都已删除，无法保存</string>
+    <string name="trimmer_toast_edited_saved">视频已编辑并保存成功！</string>
+    <string name="trimmer_toast_export_failed_fmt">导出失败：%1$s</string>
+
+    <!-- 更新对话框 -->
+    <string name="update_dialog_title">ScreenX 更新</string>
+    <string name="update_dialog_current_fmt">当前：v%1$s • GitHub 发布页</string>
+    <string name="update_dialog_download_btn">下载 ScreenX 更新（APK）</string>
+    <string name="update_dialog_github_btn">打开 GitHub 页面</string>
+    <string name="update_dialog_later_btn">稍后</string>
+
+    <!-- 通知与服务 -->
+    <string name="notif_title_recorder">ScreenX 录屏</string>
+    <string name="notif_status_recording">正在录屏…</string>
+    <string name="notif_status_paused">录制已暂停</string>
+    <string name="notif_status_floating">悬浮控制条已激活 • 点击打开</string>
+    <string name="notif_action_pause">暂停</string>
+    <string name="notif_action_resume">继续</string>
+    <string name="notif_action_stop">停止</string>
+    <string name="notif_action_exit">退出</string>
+    <string name="notif_action_hide_ball">隐藏球</string>
+    <string name="notif_title_stealth">ScreenX — 隐蔽录制</string>
+    <string name="notif_status_stealth">隐蔽录制进行中</string>
+    <string name="notif_channel_name">屏幕录制服务</string>
+    <string name="notif_channel_desc">显示带控制按钮的持续录屏通知</string>
+    <string name="toast_permission_denied">屏幕录制权限被拒绝</string>
+    <string name="toast_overlay_required">浮动控件需要“显示在其他应用上层”权限</string>
+    <string name="toast_video_deleted">视频已成功删除</string>
+
+    <!-- 其他界面字符串 -->
+    <string name="discard_changes_title">放弃更改？</string>
+    <string name="discard_changes_msg">你有未保存的编辑。确定要放弃并退出吗？</string>
+    <string name="discard">放弃</string>
+    <string name="split_here">在此分割</string>
+    <string name="restore_part">恢复部分</string>
+    <string name="delete_part">删除部分</string>
+    <string name="keep_app_open">请保持 ScreenX 打开</string>
+    <string name="choose_from_device">从设备选择</string>
+    <string name="browse_internal_storage">从内部存储浏览文件</string>
+    <string name="recent_captures">最近捕获</string>
+    <string name="no_recordings_available">没有可用的录制</string>
+    <string name="start_pairing_helper">启动配对助手</string>
+    <string name="open_developer_settings">打开开发者设置</string>
+    <string name="listening_pairing_dialog">正在监听配对对话框…</string>
+    <string name="tap_pair_device_code">在无线调试中点击“使用配对码配对设备”</string>
+    <string name="pairing_complete">配对完成</string>
+    <string name="device_paired_stealth">设备已配对，可进行隐蔽录制。</string>
+    <string name="available_space">可用空间</string>
+    <string name="auto_rotate">自动旋转</string>
+    <string name="fps_video_fmt">%1$d FPS 视频</string>
+    <string name="finalizing_recording">正在收尾并保存录制…</string>
+    <string name="merging_audio_gallery">正在合并音频并添加到图库</string>
+    <string name="no_recordings_tap_refresh">未显示录制。点击刷新</string>
+    <string name="stealth_rules_bypass">可绕过 Snapchat、Instagram 和银行类应用的录制检测，且不触发警报。</string>
+    <string name="stealth_rule_3min">3 分钟会话限制</string>
+    <string name="stealth_rule_3min_desc">Android 将 screenrecord 会话限制为 3 分钟。ScreenX 会自动分段重启。</string>
+    <string name="stealth_rule_wireless">一次性无线配对</string>
+    <string name="stealth_rule_wireless_desc">Android 11+ 上需要一次性无线调试配对。</string>
+    <string name="got_it">知道了</string>
+    <string name="enable">启用</string>
+    <string name="edit_video">编辑视频</string>
+    <string name="save_video">保存视频</string>
+    <string name="quick_tools">快捷工具</string>
+
+    <string name="adb_pairing_dialog_stealth_setup">隐蔽录制设置</string>
+    <string name="adb_status_connected_ready">状态：已连接并就绪</string>
+    <string name="adb_status_paired_needs_connect">状态：已配对（需连接）</string>
+    <string name="adb_status_onetime_pairing">一次性无线配对</string>
+    <string name="adb_tab_quick_notification">快捷通知</string>
+    <string name="adb_tab_manual_port">手动/端口输入</string>
+    <string name="adb_pair_notification_hint">通过 Android 通知回复轻松配对：</string>
+    <string name="adb_step1_launch_title">启动无线调试</string>
+    <string name="adb_step1_launch_desc">点击下方“启动配对助手”。ScreenX 会打开 Android 开发者选项。</string>
+    <string name="adb_step2_pair_code_title">点击“使用配对码配对设备”</string>
+    <string name="adb_step2_pair_code_desc">打开无线调试并点击以显示 6 位配对码。</string>
+    <string name="adb_step3_reply_title">在 ScreenX 通知上回复</string>
+    <string name="adb_step3_reply_desc">下拉通知栏，点击“回复”，输入 6 位配对码并发送。</string>
+    <string name="stop">停止</string>
+    <string name="adb_manual_step1_title">第 1 步：与设备配对</string>
+    <string name="adb_manual_step1_desc">在无线调试 → “使用配对码配对设备”中：\n（提示：可用分屏保持对话框打开，使端口保持活动）</string>
+    <string name="adb_device_ip_label">设备 IP 地址</string>
+    <string name="adb_manual_step2_title">第 2 步：连接端口</string>
+    <string name="adb_manual_step2_desc">无线调试界面显示的主端口（如 41927），或留空自动：</string>
+    <string name="adb_connect_port_label">连接端口（可选）</string>
+    <string name="adb_connect_btn">连接</string>
+    <string name="adb_err_invalid_port">请输入有效的 5 位配对端口</string>
+    <string name="adb_err_invalid_code">请输入 6 位配对码</string>
+    <string name="adb_success_paired_now_connect">配对成功！请在下方连接。</string>
+    <string name="adb_success_connected">已连接！隐蔽录制已就绪。</string>
+    <string name="adb_err_connect_failed">连接失败</string>
+    <string name="stealth_enable_title">启用隐蔽录制</string>
+    <string name="stealth_review_desc">启用前请查看重要说明</string>
+    <string name="stealth_features_limitations">功能与限制</string>
+    <string name="fully_undetectable">完全不可检测</string>
+    <string name="keep_editing">继续编辑</string>
+    <string name="trimmer_hint_timeline">点击时间轴选择片段，然后分割或删除/恢复</string>
+    <string name="trimmer_sel_start">选区开始</string>
+    <string name="trimmer_sel_duration">选区时长</string>
+    <string name="trimmer_sel_end">选区结束</string>
+    <string name="trimmer_start">开始</string>
+    <string name="trimmer_end">结束</string>
+    <string name="trimmer_duration_label">时长</string>
+    <string name="trimmer_deleted_tag">已删除</string>
+
+    <!-- 服务、磁贴与提示 -->
+    <string name="toast_recording_stopped">录制已停止</string>
+    <string name="toast_recording_started">录制已开始</string>
+    <string name="toast_screenshot_saved">截图已保存至 Pictures/ScreenX</string>
+    <string name="toast_stealth_start_failed">启动隐蔽服务失败：%1$s</string>
+    <string name="toast_stealth_connect_failed">无法连接无线 ADB。请确保开发者选项中的无线调试已开启。</string>
+    <string name="toast_stealth_no_video">隐蔽录制结束但未保存视频</string>
+    <string name="toast_stealth_error_fmt">隐蔽录制错误：%1$s</string>
+    <string name="toast_browser_error">无法打开浏览器：%1$s</string>
+    <string name="tile_stop_stealth">停止隐蔽录制</string>
+    <string name="tile_stop_recording">停止录制</string>
+    <string name="tile_stealth_recording">隐蔽录制中…</string>
+    <string name="adb_pairing_notif_waiting_title">ScreenX：等待配对对话框</string>
+    <string name="adb_pairing_notif_waiting_sub">在开发者选项中点击“使用配对码配对设备”</string>
+    <string name="adb_pairing_notif_ready_title">ScreenX：输入配对码</string>
+    <string name="adb_pairing_notif_ready_sub_fmt">找到端口 %1$d。点击“回复”并输入屏幕上显示的 6 位配对码。</string>
+    <string name="adb_pairing_notif_pairing_title">ScreenX：正在与设备配对…</string>
+    <string name="adb_pairing_notif_pairing_sub">正在与无线调试守护进程认证…</string>
+    <string name="adb_pairing_notif_failed_title">ScreenX：配对失败</string>
+    <string name="adb_pairing_notif_failed_sub">配对失败。请点击“重试”并使用新的配对码。</string>
+    <string name="reply">回复</string>
+    <string name="retry">重试</string>
+    <string name="adb_port_auto_placeholder">如 41927，或留空自动</string>
+    <string name="toast_shake_detected">检测到摇晃！正在停止…</string>
+    <string name="toast_storage_critically_low_fmt">存储空间严重不足（剩余 %1$d MB）！安全录制至少需要 %2$d MB。</string>
+    <string name="toast_storage_almost_full_fmt">存储空间即将耗尽（剩余 %1$d MB）！录制已自动停止并安全收尾。</string>
+    <string name="toast_storage_safeguard_reason">存储空间安全保护：录制已安全保存！</string>
+    <string name="toast_record_start_failed_fmt">启动录制失败：%1$s</string>
+    <string name="toast_mic_not_active">当前录制模式下麦克风未激活</string>
+    <string name="toast_mic_muted">麦克风已静音</string>
+    <string name="toast_mic_unmuted">麦克风已取消静音</string>
+    <string name="toast_stealth_not_ready">隐蔽录制连接未就绪。请在设置中重新配对。</string>
+    <string name="adb_pairing_notif_success_title">ScreenX 隐蔽录制配对成功！</string>
+    <string name="adb_pairing_notif_success_sub">点击打开 ScreenX。隐蔽录制现已就绪。</string>
+    <string name="adb_pairing_notif_success_toast">ScreenX 配对成功！</string>
+    <string name="adb_pairing_code_label_short">6 位配对码</string>
+    <string name="toast_mic_init_failed">无法初始化麦克风 — 请检查应用权限。</string>
+    <string name="toast_mic_unavailable_internal_only">麦克风不可用。仅录制内部音频。</string>
+    <string name="toast_internal_audio_android10">内部音频录制需要 Android 10 或更高版本。</string>
+    <string name="adb_pairing_port_placeholder">如 33625</string>
+
+    <!-- 诊断与日志导出 -->
+    <string name="section_diagnostics">诊断与日志</string>
+    <string name="setting_export_logs_title">导出诊断日志（log.txt）</string>
+    <string name="setting_export_logs_sub">生成并分享详细 log.txt 以诊断方向与设备问题</string>
+    <string name="toast_exporting_logs">正在生成诊断日志 log.txt…</string>
+    <string name="toast_logs_ready">诊断日志已准备好，可分享</string>
+    <string name="toast_logs_failed">导出日志失败：%1$s</string>
+
+    <!-- ADB 连续录制与自动合并 -->
+    <string name="setting_adb_auto_merge_title">超过 3 分钟自动继续并合并</string>
+    <string name="setting_adb_auto_merge_sub">绕过 Android 的 3 分钟限制。无缝自动开始下一段，并将所有部分合并为单个视频。</string>
+    <string name="setting_adb_record_speaker_title">从扬声器录制音频</string>
+    <string name="setting_adb_record_speaker_sub">采集设备扬声器播放的游戏与应用音频，带噪声清除和音量提升。无需权限弹窗。</string>
+    <string name="toast_adb_merging">ScreenX 正在将录制合并为单个文件…</string>
+    <string name="toast_adb_merged_success">录制已成功合并并保存</string>
+    <string name="toast_adb_merge_fallback">自动合并失败；各录制分段已分别保存</string>
+    <string name="notif_saving_progress">正在收尾并将视频保存至图库…</string>
+    <string name="notif_merging_progress_fmt">正在将 %1$d 个录制分段合并为单个视频…</string>
+</resources>

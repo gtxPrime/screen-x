@@ -20,13 +20,15 @@ object LocaleHelper {
     const val LANG_UKRAINIAN = "uk"
     const val LANG_RUSSIAN = "ru"
     const val LANG_HINDI = "hi"
+    const val LANG_CHINESE = "zh"
 
     val SUPPORTED_LANGUAGES = listOf(
         AppLanguage(LANG_ENGLISH, "English", "English", "EN"),
         AppLanguage(LANG_SPANISH, "Español", "Spanish", "ES"),
         AppLanguage(LANG_UKRAINIAN, "Українська", "Ukrainian", "UK"),
         AppLanguage(LANG_RUSSIAN, "Русский", "Russian", "RU"),
-        AppLanguage(LANG_HINDI, "हिन्दी", "Hindi", "HI")
+        AppLanguage(LANG_HINDI, "हिन्दी", "Hindi", "HI"),
+        AppLanguage(LANG_CHINESE, "中文简体", "Chinese", "ZH")
     )
 
     fun getLanguageByCode(code: String): AppLanguage {
