@@ -36,6 +36,7 @@
     <string name="lang_uk">Українська</string>
     <string name="lang_ru">Русский</string>
     <string name="lang_hi">हिन्दी</string>
+    <string name="lang_zh">中文简体</string>
 
     <!-- Settings Sections -->
     <string name="section_storage_safety">STORAGE &amp; SAFETY</string>
